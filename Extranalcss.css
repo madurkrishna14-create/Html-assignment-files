@@ -1,0 +1,12 @@
+body{
+    padding: 50px;
+    margin: 0px;
+}
+
+div{
+    color:orange;
+    font-size: 3rem;
+}
+.fa{
+    color: red;
+}
